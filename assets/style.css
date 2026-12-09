@@ -76,7 +76,7 @@ p{margin:0 0 16px}
 .hero .acoes{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
 .sky{position:absolute;right:max(0px,calc((100vw - 1500px)/2));bottom:0;height:min(92%,780px);width:auto;z-index:1;pointer-events:none}
 .js .sky{animation:sobe 1.2s cubic-bezier(.2,.7,.2,1) both}
-@keyframes sobe{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes sobe{from{opacity:0;transform:translateY(40px)}}
 .pilares{position:relative;z-index:2;margin-top:auto;background:linear-gradient(180deg,rgba(6,15,43,.55),rgba(6,15,43,.9));backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-top:1px solid rgba(255,255,255,.1)}
 .hero .texto{padding-bottom:80px}
 .pilares .grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
