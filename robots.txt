@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://painelprimecapital.com.br/sitemap.xml
